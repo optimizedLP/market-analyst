@@ -3,3 +3,4 @@ backend/.env
 frontend/.next/
 frontend/node_modules/
 .DS_Store
+testting-docs.txt
